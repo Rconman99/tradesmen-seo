@@ -5,3 +5,8 @@ export const dataset =
 
 export const projectId =
   process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || "not-configured";
+
+// The placeholder is a well-formed ID, so test for it by name: a build without
+// Sanity settings then gets an empty blog instead of failing.
+export const isSanityConfigured =
+  projectId !== "not-configured" && /^[a-z0-9-]+$/.test(projectId);
