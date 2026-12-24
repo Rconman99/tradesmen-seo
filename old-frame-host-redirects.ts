@@ -10,7 +10,7 @@
  * Undo: remove the redirects() entry in next.config.ts.
  */
 
-const OLD_HOST = "template-delta-ten\\.vercel\\.app";
+const OLD_HOST = "template-.*\\.vercel\\.app"; // TEST BRANCH ONLY, never merge
 
 const UTAH = "https://www.framerestorationutah.com";
 const TEXAS = "https://www.framerestoration.com";
